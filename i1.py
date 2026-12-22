@@ -1,1 +1,2 @@
-hi this is
+a=789
+print(a)
