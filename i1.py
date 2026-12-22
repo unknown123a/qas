@@ -1,1 +1,2 @@
-hi this is
+a=56
+print(a)
